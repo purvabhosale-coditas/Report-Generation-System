@@ -11,7 +11,9 @@ public class Trigger {
 	}
 
 	public static void main(String[] args) throws InterruptedException {
-		ExecutorService engine = Executors.newFixedThreadPool(2);
+		
+		int workers = 2;
+		ExecutorService engine = Executors.newFixedThreadPool(workers);
 		
 		CountDownLatch latch = new CountDownLatch(8);
 		
